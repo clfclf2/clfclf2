@@ -11,7 +11,7 @@ RESTful API 설계, 인증·인가 구조, 데이터 흐름 설계에 강점을 
 
 ## 🔗 Blog & Portfolio
 
-- **Dev Blog**: https://www.notion.so/adam9e96/adam9e96-DevBlog-2e79b56379408095953cc0aa0db2e138  
+- **Dev Blog**: https://www.notion.so/CatPick-29d5695c87d58096b293eddcf9e82487
 - **Portfolio**: (추가 예정)
 
 ---
